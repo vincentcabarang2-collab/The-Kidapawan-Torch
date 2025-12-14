@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Kidapawan Torch</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #b22222;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+    }
+    nav button {
+      background: none;
+      color: white;
+      border: none;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    nav button:hover {
+      background: #555;
+    }
+    #content {
+      padding: 20px;
+      background: white;
+      margin: 20px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>The Kidapawan Torch</h1>
+  <p>News • Opinions • Stories</p>
+</header>
+
+<nav>
+  <button onclick="showNews()">News</button>
+  <button onclick="showOpinions()">Opinions</button>
+  <button onclick="showStories()">Stories</button>
+</nav>
+
+<div id="content">
+  <h2>Welcome</h2>
+  <p>Select a section to read.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
